@@ -1,3 +1,5 @@
+![logo](logo.gif)
+
 This is a list of all the pages in OptiPerl' s documentation, grouped by subject.
 
 ## **Introduction**
