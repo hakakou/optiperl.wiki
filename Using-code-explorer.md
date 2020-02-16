@@ -1,0 +1,1 @@
+You can change the names of variables using the code explorer. Select a variable under the Scalars, Arrays or Hashes node, and left-click once to rename. Enter the new name. Afterwards a search and replace will be made automatically on the script and the code explorer will be updated again.

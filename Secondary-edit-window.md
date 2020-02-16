@@ -1,0 +1,3 @@
+The secondary edit windows are windows that can be opened and linked to files open in the main editor. The editors will link to the same file and not copies of the same file. This means that changing text in one will automatically change the text in all windows that are linked to the same file.
+
+If you have the option "Synchronized scrolling" on then also scrolling is linked. This can be useful when comparing two files. OptiPerl however has a [[File Compare]] tool.

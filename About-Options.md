@@ -1,0 +1,1 @@
+OptiPerl's Options dialog has over 230 options (not including 5 text styles with 33 color syntax elements each) to customize every aspect of OptiPerl. These options are saved in the file `Settings.ini` in the [[Application Data Folder|Application-data-folder]]. OptiPerl does not use the Windows registry for anything except the users registration data.

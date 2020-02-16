@@ -1,0 +1,1 @@
+The auto view window is a file viewer that updates each time the target file is modified. It can be used to monitor a file that your script uses. For log files however you can use the items Server / Error & Access logs.

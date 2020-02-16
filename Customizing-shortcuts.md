@@ -1,0 +1,3 @@
+Almost all of OptiPerl's commands (except some standard keys of the editor like arrow keys, home and end), even [[custom tools|Configuring-user-tools]] you create can have a shortcut assigned to. This can be done from Tools Menu / Edit Shortcuts.
+
+To select or change a shortcut, select the action you want, and press the shortcut in the edit box of the window. Afterwards, press the "set" button. If the shortcut is already used, then you be prompted to select a different shortcut.

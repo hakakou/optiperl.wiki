@@ -1,0 +1,3 @@
+When you have finished developing your script offline, if it's meant to be used on a production server, you will need to upload it
+
+OptiPerl uploads files two ways: Either by saving the file to a [[remote location|opensavetoremotelocation]] from menu File, or when [[publishing a project|projectpublishing]]. Both methods send files via FTP or SFTP, and the setup is done from the Remote transfer session dialog in menu "Tools".

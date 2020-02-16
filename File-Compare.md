@@ -1,0 +1,1 @@
+The file compare tools is handy to view two file's differences. Press the buttons to select the files you want and then the compare button to start. The first file by default will be the active file in the editor.

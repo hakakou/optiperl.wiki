@@ -1,0 +1,1 @@
+Included with OptiPerl is all of Perl's Core and Module documentation, organized with topics and keywords. You can also search for custom queries. Open the help manually from Help/Perl Documentation, or search for the keyword under the cursor in the main editor by pressing F1.

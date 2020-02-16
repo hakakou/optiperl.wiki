@@ -1,0 +1,1 @@
+OptiPerl can create backups of files. Backups can be saved to a special folder, or compressed into a zip archive, or both. You can also name the resulting files using tags that can include date and time. For more information and examples, see the section "backups" in Options Dialog.
