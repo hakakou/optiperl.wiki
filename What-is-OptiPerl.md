@@ -1,7 +1,5 @@
 ![logo](logo.gif)
 
-
-
 OptiPerl will help you create CGI scripts in Perl, offline in Windows. It is a fully integrated developing environment for creating, testing, debugging and running perl scripts, directly or through associated html documents.
 
 Read [[Setting Up|Setting-up]] to setup Perl in Windows and OptiPerl.
